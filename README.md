@@ -187,6 +187,6 @@ DocHermes is licensed under the MIT License. See [LICENSE](LICENSE).
 If you found this to be useful, consider donating by sending magic internet monies to:
 
 ```text
-sol: 79TNuyFNZWhDeFF1RUNA5Xk9Pccvb7xPYqLukBxCeWbb
+sol: 8qjvgQJL4jkqL3fWrREc95t1aHQengJsjh2UjQ7QpjX2
 evm: 0xa2c0abd1a1fcb5aee12f80651ae7f646371a66ed
 ```
